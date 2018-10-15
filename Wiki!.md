@@ -3,6 +3,8 @@ Welcome to the cms-onebyteoftravel wiki!
 1. Django-CMS
 > `Django 1.11`
 > `python 2.7`
+> `djangocms-blog==0.9.7`
+> `django-cms==3.5.2`
 2. Google App Engine
 > `Standard Enviroment`
 <pre>
@@ -41,9 +43,12 @@ Welcome to the cms-onebyteoftravel wiki!
 </pre>
 3. SQL instance : Google Cloud Platform
 
-`db-f1-micro`
-``1 vCPUs`, `memory 614.4 MB.``
+> `db-f1-micro`
+> `1 vCPUs`, `memory 614.4 MB.`
 
-4. Domain Name Registrar
+4. Domain mapping & SSL certificates
+> `Google managed`
+
+5. Domain name registration
 > `Gandi.net`
 
