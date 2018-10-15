@@ -41,7 +41,7 @@ handlers:
 automatic_scaling:
   min_idle_instances: automatic
 </pre>
-3. SQL instance : Google Cloud Platform
+3. SQL Instance : Google Cloud Platform
 
 > `db-f1-micro`
 > `1 vCPUs`, `memory 614.4 MB.`
@@ -49,9 +49,23 @@ automatic_scaling:
 4. Domain mapping & SSL certificates
 > `Google managed`
 
-5. Domain name registration
+5. Domain Name Registration
 > `Gandi.net`
 
 6. Google Analytics
 > `gtag.js`
+
+7. Social Share
+> `LinkedIn`
+> `Google+`
+> `Facebook`
+> `Twitter`
+
+8. Sitemap XML
+> `django.contrib.sitemaps`
+> `http://onebyteoftravel.com/sitemap.xml`
+
+9. RSS feed
+> `google feedburner`
+> `http://feeds.feedburner.com/OneByteOfTravel`
 
