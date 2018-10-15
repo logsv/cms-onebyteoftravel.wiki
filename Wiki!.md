@@ -8,7 +8,6 @@ Welcome to the cms-onebyteoftravel wiki!
 2. Google App Engine
 > `Standard Enviroment`
 <pre>
-
 runtime: python27
 api_version: '1'
 env: standard
@@ -52,4 +51,7 @@ automatic_scaling:
 
 5. Domain name registration
 > `Gandi.net`
+
+6. Google Analytics
+> `gtag.js`
 
