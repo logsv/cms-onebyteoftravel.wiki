@@ -8,38 +8,39 @@ Welcome to the cms-onebyteoftravel wiki!
 2. Google App Engine
 > `Standard Enviroment`
 <pre>
-`runtime: python27`
-`api_version: '1'`
-`env: standard`
-`threadsafe: true`
-`instance_class: F1`
-`libraries:`
-  `- name: pytz`
-    `version: '2017.2'`
-  `- name: six`
-    `version: 1.9.0`
-  `- name: MySQLdb`
-    `version: 1.2.5`
-  `- name: django`
-    `version: '1.11'`
-  `- name: ssl`
-    `version: 2.7.11`
-  `- name: pytz`
-    `version: '2017.3'`
-  `- name: PIL`
-    `version: 1.1.7`
-  `- name: lxml`
-    `version: 3.7.3`
-`handlers:`
-  `- url: '/static/(.*)'`
-    `application_readable: false`
-    `static_files: "static/\\1"`
-    `require_matching_file: false`
-    `upload: 'static/.*'`
-  `- url: '.*'`
-    `script: onebyteoftravel.wsgi.application`
-`automatic_scaling:`
-  `min_idle_instances: automatic`
+
+runtime: python27
+api_version: '1'
+env: standard
+threadsafe: true
+instance_class: F1
+libraries:
+  - name: pytz
+    version: '2017.2'
+  - name: six
+    version: 1.9.0
+  - name: MySQLdb
+    version: 1.2.5
+  - name: django
+    version: '1.11'
+  - name: ssl
+    version: 2.7.11
+  - name: pytz
+    version: '2017.3'
+  - name: PIL
+    version: 1.1.7
+  - name: lxml
+    version: 3.7.3
+handlers:
+  - url: '/static/(.*)'
+    application_readable: false
+    static_files: "static/\\1"
+    require_matching_file: false
+    upload: 'static/.*'
+  - url: '.*'
+    script: onebyteoftravel.wsgi.application
+automatic_scaling:
+  min_idle_instances: automatic
 </pre>
 3. SQL instance : Google Cloud Platform
 
