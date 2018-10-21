@@ -52,8 +52,8 @@ automatic_scaling:
 5. Domain Name Registration
 > `Gandi.net`
 
-6. Google Analytics
-> `gtag.js`
+6. Analytics
+> `Google analytics gtag.js`
 
 7. Social Share
 > `LinkedIn`
