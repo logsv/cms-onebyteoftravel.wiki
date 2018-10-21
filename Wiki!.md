@@ -71,7 +71,7 @@ automatic_scaling:
 
 10. SEO - Sitemap.xml submitted to 
 > `google webmaster`
-> > `bing webmaster`
+> `bing webmaster`
 
 11. Blog comment hosting
 > `Disqus`
