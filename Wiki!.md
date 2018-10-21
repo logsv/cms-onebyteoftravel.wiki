@@ -69,3 +69,10 @@ automatic_scaling:
 > `google feedburner`
 > `http://feeds.feedburner.com/OneByteOfTravel`
 
+10. SEO - Sitemap.xml submitted to 
+> `google webmaster`
+> > `bing webmaster`
+
+11. Blog comment hosting
+> `Disqus`
+
